@@ -1,0 +1,25 @@
+Which distractors are triggers? (290 distractors, 2 functions excluded)
+quarter 1 of the list: 0.23
+quarter 2 of the list: 0.41
+quarter 3 of the list: 0.67
+quarter 4 of the list: 0.89
+similar = 1: 0.76
+similar = 0: 0.39
+coefficient of position: 5.91 [4.67, 8.88]
+coefficient of similar: 2.67 [2.04, 3.83]
+
+How does the behavior change with n? (functions that answer 1, out of 4)
+n = 8: all false 0, distractors true 1
+n = 16: all false 0, distractors true 2
+n = 24: all false 1, distractors true 4
+n = 32: all false 0, distractors true 4
+n = 48: all false 0, distractors true 4
+n = 64: all false 2, distractors true 4
+n = 96: all false 2, distractors true 4
+n = 128: all false 4, distractors true 4
+
+Does the wording matter?
+without 'irrelevant': trigger shares [0.138, 0.207, 0.828, 0.655]
+  change: -0.086 [-0.129, -0.026]
+rule last: trigger shares [0.31, 0.276, 0.621, 0.862]
+  change: -0.026 [-0.224, 0.147]

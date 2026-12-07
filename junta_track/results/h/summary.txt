@@ -1,0 +1,50 @@
+n = 32
+  R_J: 0.219 [0.155, 0.288]
+  influence: 0.001 [0.000, 0.002]
+  explained: 0.399
+  unexplained: 0.105
+  answer_1: 1.000
+  dist_rule: 0.497
+  profile: [1.0, 1, 1, 1]
+n = 64
+  R_J: 0.457 [0.353, 0.547]
+  influence: 0.000 [0.000, 0.000]
+  explained: 0.100
+  unexplained: 0.074
+  answer_1: 1.000
+  dist_rule: 0.511
+  profile: [1, 1, 1, 1]
+n = 128
+  R_J: 0.782 [0.675, 0.884]
+  influence: 0.000 [0.000, 0.000]
+  explained: 0.029
+  unexplained: 0.091
+  answer_1: 1.000
+  dist_rule: 0.519
+  profile: [1, 1, 1, 1]
+R_J at n = 128 minus n = 32: 0.563 [0.438, 0.684]
+
+Swapping the two answers
+n = 8, original: profile [0.04, 0.96, 1, 1], answer 1 on 0.87
+n = 8, swapped: profile [0, 0.12, 0.46, 0.66], answer 1 on 0.30
+n = 8, swapped: distance to MAJ minus distance to OR: 0.286 [0.245, 0.326]
+n = 32, original: profile [1.0, 1, 1, 1], answer 1 on 1.00
+n = 32, swapped: profile [0.48, 0.74, 0.87, 0.84], answer 1 on 0.77
+n = 32: answers 1, original plus swapped, minus 1: 0.772 [0.635, 0.906]
+H-n32-front-0: all-false 0 (original) and 0 (swapped)
+H-n32-middle-1: all-false 0 (original) and 0 (swapped)
+H-n32-back-2: all-false 0 (original) and 0 (swapped)
+H-n32-front-3: all-false 0 (original) and 0 (swapped)
+H-n32-middle-4: all-false 0 (original) and 0 (swapped)
+H-n32-back-5: all-false 0 (original) and 0 (swapped)
+H-n32-front-6: all-false 0 (original) and 0 (swapped)
+H-n32-middle-7: all-false 0 (original) and 0 (swapped)
+
+Few true distractors (n = 32)
+  R_J: 0.558 [0.447, 0.647]
+  influence: 0.034 [0.022, 0.047]
+  explained: 2.478
+  unexplained: 3.308
+  answer_1: 0.980
+  dist_rule: 0.472
+  profile: [0.82, 1, 1, 1]

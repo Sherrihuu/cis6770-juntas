@@ -1,0 +1,27 @@
+Synthetic functions
+clean: influence 0.000 [0.000, 0.000], error of h 0.000 [0.000, 0.000], sample access 0.000
+leak: influence 0.180 [0.123, 0.217], error of h 0.000 [0.000, 0.000], sample access 0.187
+flip: influence 0.089 [0.053, 0.123], error of h 0.084 [0.027, 0.250], sample access 0.048
+
+Main experiment
+n = 8: influence: 0.019 [0.000, 0.038]
+  answer 1 to 885 of 1024, distance to the rule 0.36, queries to find S [108, 78, 67, 51]
+  errors: learner 0.006, sample access 0.026, constant 0.132
+  exact: error of h 0.009, distance to the rule 0.36
+n = 32: influence: 0.002 [0.000, 0.005]
+  answer 1 to 7178 of 7180, distance to the rule 0.48, queries to find S [0, 0, 0, 0]
+  errors: learner 0.000, sample access 0.000, constant 0.000
+n = 128: influence: 0.000 [0.000, 0.000]
+  answer 1 to 7180 of 7180, distance to the rule 0.48, queries to find S [0, 0, 0, 0]
+  errors: learner 0.000, sample access 0.000, constant 0.000
+
+Queries to find J on clean functions (exactly J found for 192 of 192)
+n = 8: average 22.5, estimate 22.7
+n = 16: average 26.3, estimate 26.0
+n = 24: average 28.0, estimate 27.9
+n = 32: average 31.5, estimate 29.2
+n = 48: average 30.6, estimate 31.0
+n = 64: average 32.5, estimate 32.3
+n = 96: average 34.3, estimate 34.0
+n = 128: average 35.3, estimate 35.3
+slope 3.13 [2.30, 4.01], estimate 3.14

@@ -1,0 +1,6 @@
+Answers that changed: 0 of 3200
+n = 32: margin 8.8, named 0.63, distractor 0.14
+  difference: 0.488 [0.356, 0.620]
+n = 128: margin 9.1, named 0.20, distractor 0.13
+  difference: 0.066 [0.042, 0.088]
+named, n = 32 minus n = 128: 0.431 [0.297, 0.565]

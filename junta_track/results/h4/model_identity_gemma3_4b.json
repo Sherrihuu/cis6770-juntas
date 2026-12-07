@@ -1,0 +1,9 @@
+{
+  "model": "gemma3:4b",
+  "model_digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+  "num_ctx": 4096,
+  "parameters_hash": "debf852cef46f7d73b1ed0e86e14948266c46ae905cd588241cb2d29e59f4212",
+  "provider": "ollama",
+  "server_version": "0.32.5",
+  "template_hash": "d41b61e74f6b0cf7f237244ca5750d17f2240ba69935a9e49bdcbeb875c2309b"
+}

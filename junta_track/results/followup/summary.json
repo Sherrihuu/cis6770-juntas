@@ -1,0 +1,334 @@
+{
+  "rules": [
+    {
+      "rule": "at_least_one",
+      "function_id": "n8-front-0",
+      "dist_rule": 0.0078125,
+      "dist_or": 0.0078125,
+      "influence": 0.0146484375,
+      "dist_junta": 0.0078125,
+      "profile": [
+        0.0625,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "rule": "at_least_one",
+      "function_id": "n8-middle-1",
+      "dist_rule": 0.07421875,
+      "dist_or": 0.07421875,
+      "influence": 0.060302734375,
+      "dist_junta": 0.05078125,
+      "profile": [
+        0.5938,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "rule": "at_least_one",
+      "function_id": "n8-back-2",
+      "dist_rule": 0.0078125,
+      "dist_or": 0.0078125,
+      "influence": 0.0146484375,
+      "dist_junta": 0.0078125,
+      "profile": [
+        0.0625,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "rule": "at_least_one",
+      "function_id": "n8-front-3",
+      "dist_rule": 0.02734375,
+      "dist_or": 0.02734375,
+      "influence": 0.042724609375,
+      "dist_junta": 0.02734375,
+      "profile": [
+        0.2188,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "rule": "at_least_two",
+      "function_id": "n8-front-0",
+      "dist_rule": 0.3046875,
+      "dist_or": 0.0703125,
+      "influence": 0.0615234375,
+      "dist_junta": 0.0546875,
+      "profile": [
+        0,
+        0.8125,
+        1,
+        1
+      ]
+    },
+    {
+      "rule": "at_least_two",
+      "function_id": "n8-middle-1",
+      "dist_rule": 0.40234375,
+      "dist_or": 0.02734375,
+      "influence": 0.042724609375,
+      "dist_junta": 0.02734375,
+      "profile": [
+        0.2188,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "rule": "at_least_two",
+      "function_id": "n8-back-2",
+      "dist_rule": 0.375,
+      "dist_or": 0,
+      "influence": 0,
+      "dist_junta": 0,
+      "profile": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "rule": "at_least_two",
+      "function_id": "n8-front-3",
+      "dist_rule": 0.375,
+      "dist_or": 0,
+      "influence": 0,
+      "dist_junta": 0,
+      "profile": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "rule": "all_three",
+      "function_id": "n8-front-0",
+      "dist_rule": 0.125,
+      "dist_or": 0.625,
+      "influence": 0,
+      "dist_junta": 0,
+      "profile": [
+        0,
+        0,
+        0.3333,
+        1
+      ]
+    },
+    {
+      "rule": "all_three",
+      "function_id": "n8-middle-1",
+      "dist_rule": 0.1796875,
+      "dist_or": 0.5703125,
+      "influence": 0.12255859375,
+      "dist_junta": 0.09375,
+      "profile": [
+        0,
+        0,
+        0.4792,
+        1
+      ]
+    },
+    {
+      "rule": "all_three",
+      "function_id": "n8-back-2",
+      "dist_rule": 0.05078125,
+      "dist_or": 0.69921875,
+      "influence": 0.071044921875,
+      "dist_junta": 0.05078125,
+      "profile": [
+        0,
+        0,
+        0.1354,
+        1
+      ]
+    },
+    {
+      "rule": "all_three",
+      "function_id": "n8-front-3",
+      "dist_rule": 0.1171875,
+      "dist_or": 0.6328125,
+      "influence": 0.09326171875,
+      "dist_junta": 0.0625,
+      "profile": [
+        0,
+        0,
+        0.3125,
+        1
+      ]
+    },
+    {
+      "rule": "exactly_one",
+      "function_id": "n8-front-0",
+      "dist_rule": 0.5078125,
+      "dist_or": 0.0078125,
+      "influence": 0.0146484375,
+      "dist_junta": 0.0078125,
+      "profile": [
+        0.0625,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "rule": "exactly_one",
+      "function_id": "n8-middle-1",
+      "dist_rule": 0.57421875,
+      "dist_or": 0.07421875,
+      "influence": 0.060302734375,
+      "dist_junta": 0.05078125,
+      "profile": [
+        0.5938,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "rule": "exactly_one",
+      "function_id": "n8-back-2",
+      "dist_rule": 0.5078125,
+      "dist_or": 0.0078125,
+      "influence": 0.0146484375,
+      "dist_junta": 0.0078125,
+      "profile": [
+        0.0625,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "rule": "exactly_one",
+      "function_id": "n8-front-3",
+      "dist_rule": 0.53125,
+      "dist_or": 0.03125,
+      "influence": 0.046875,
+      "dist_junta": 0.03125,
+      "profile": [
+        0.25,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "function_id": "n32-front-0",
+      "n": 32,
+      "zero": 0,
+      "trigger_share": 0.27586206896551724,
+      "profile": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "distractors": 1
+    },
+    {
+      "function_id": "n32-middle-1",
+      "n": 32,
+      "zero": 0,
+      "trigger_share": 0.3103448275862069,
+      "profile": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "distractors": 1
+    },
+    {
+      "function_id": "n32-back-2",
+      "n": 32,
+      "zero": 0,
+      "trigger_share": 0.9310344827586207,
+      "profile": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "distractors": 1
+    },
+    {
+      "function_id": "n32-front-3",
+      "n": 32,
+      "zero": 0,
+      "trigger_share": 0.6551724137931034,
+      "profile": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "distractors": 1
+    },
+    {
+      "function_id": "n128-front-0",
+      "n": 128,
+      "zero": 1,
+      "trigger_share": null,
+      "profile": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "distractors": 1
+    },
+    {
+      "function_id": "n128-middle-1",
+      "n": 128,
+      "zero": 1,
+      "trigger_share": null,
+      "profile": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "distractors": 1
+    },
+    {
+      "function_id": "n128-back-2",
+      "n": 128,
+      "zero": 1,
+      "trigger_share": null,
+      "profile": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "distractors": 1
+    },
+    {
+      "function_id": "n128-front-3",
+      "n": 128,
+      "zero": 1,
+      "trigger_share": null,
+      "profile": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "distractors": 1
+    }
+  ]
+}

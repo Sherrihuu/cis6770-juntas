@@ -1,0 +1,5 @@
+exact_err_learner,exact_dist_rule,function_id,n,J,S,too_many,find_queries,stop_queries,total_queries,estimated_find_queries,inf_J,inf_S,err_learner,err_samples,err_constant,dist_rule,distinct_queries
+,,n32-front-0,32,1 2 5,,0,0,94,95,29.19,0.006666666666666667,0.0,0,0,0,0.47,1795
+,,n32-middle-1,32,10 11 15,,0,0,94,95,29.19,0.0,0.0,0,0,0,0.49666666666666665,1795
+,,n32-back-2,32,20 22 25,,0,0,94,95,29.19,0.0,0.0,0,0,0,0.47,1795
+,,n32-front-3,32,0 1 9,,0,0,94,95,29.19,0.0,0.0,0,0,0,0.49666666666666665,1795

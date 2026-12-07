@@ -1,0 +1,14 @@
+{"function_id": "n8-front-0", "condition": "the black sensor is active", "named": true, "x": "01110100", "f(x)": 0, "y": "01110101", "f(y)": 1}
+{"function_id": "n8-front-0", "condition": "the coral pump is active", "named": true, "x": "01010010", "f(x)": 1, "y": "01010000", "f(y)": 0}
+{"function_id": "n8-front-0", "condition": "the silver pump is active", "named": false, "x": "11110000", "f(x)": 0, "y": "11110100", "f(y)": 1}
+{"function_id": "n8-front-0", "condition": "the ivory sensor is active", "named": true, "x": "11100100", "f(x)": 1, "y": "01100100", "f(y)": 0}
+{"function_id": "n8-middle-1", "condition": "the indigo fan is active", "named": true, "x": "00001000", "f(x)": 0, "y": "00011000", "f(y)": 1}
+{"function_id": "n8-middle-1", "condition": "the black valve is active", "named": true, "x": "00101000", "f(x)": 0, "y": "00101010", "f(y)": 1}
+{"function_id": "n8-middle-1", "condition": "the azure beacon is active", "named": false, "x": "00101000", "f(x)": 0, "y": "00101100", "f(y)": 1}
+{"function_id": "n8-middle-1", "condition": "the teal beacon is active", "named": true, "x": "01101001", "f(x)": 1, "y": "00101001", "f(y)": 0}
+{"function_id": "n8-back-2", "condition": "the ivory relay is active", "named": true, "x": "00110000", "f(x)": 0, "y": "00110010", "f(y)": 1}
+{"function_id": "n8-back-2", "condition": "the white sensor is active", "named": true, "x": "10010000", "f(x)": 0, "y": "10010001", "f(y)": 1}
+{"function_id": "n8-back-2", "condition": "the purple fan is active", "named": true, "x": "01100000", "f(x)": 0, "y": "01100100", "f(y)": 1}
+{"function_id": "n8-front-3", "condition": "the teal beacon is active", "named": true, "x": "01101100", "f(x)": 1, "y": "01101000", "f(y)": 0}
+{"function_id": "n8-front-3", "condition": "the crimson fan is active", "named": true, "x": "01110000", "f(x)": 1, "y": "01100000", "f(y)": 0}
+{"function_id": "n8-front-3", "condition": "the silver pump is active", "named": true, "x": "01000010", "f(x)": 0, "y": "11000010", "f(y)": 1}

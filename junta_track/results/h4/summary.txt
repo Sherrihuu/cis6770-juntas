@@ -1,0 +1,35 @@
+gemma3:4b, n = 32
+  R_J: 0.293 [0.206, 0.393]
+  influence: 0.002 [0.000, 0.004]
+  explained: 0.418
+  unexplained: 0.203
+  answer_1: 0.999
+  dist_rule: 0.496
+  profile: [0.99, 1, 1, 1]
+gemma3:12b, n = 32
+  R_J: 0.103 [0.068, 0.139]
+  influence: 0.104 [0.071, 0.134]
+  explained: 45.551
+  unexplained: 4.700
+  answer_1: 0.705
+  dist_rule: 0.212
+  profile: [0.0, 0.56, 0.98, 1]
+n = 32: R_J of 4b minus 12b: 0.191 [0.122, 0.268]
+gemma3:4b, n = 128
+  R_J: 0.804 [0.712, 0.897]
+  influence: 0.000 [0.000, 0.000]
+  explained: 0.030
+  unexplained: 0.112
+  answer_1: 1.000
+  dist_rule: 0.519
+  profile: [1, 1, 1, 1]
+gemma3:12b, n = 128
+  R_J: 0.581 [0.480, 0.692]
+  influence: 0.067 [0.031, 0.104]
+  explained: 3.127
+  unexplained: 4.556
+  answer_1: 0.954
+  dist_rule: 0.474
+  profile: [0.78, 0.95, 1.0, 1]
+n = 128: R_J of 4b minus 12b: 0.223 [0.083, 0.354]
+gemma3:4b on both machines: same answer to 6398 of 6400

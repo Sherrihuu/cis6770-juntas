@@ -1,0 +1,16 @@
+Which rule does the LLM compute? (n = 8)
+at_least_one: distance to rule 0.0293, to OR 0.029, influence 0.033, profile [0.23, 1, 1, 1]
+at_least_two: distance to rule 0.3643, to OR 0.024, influence 0.026, profile [0.05, 0.95, 1, 1]
+all_three: distance to rule 0.1182, to OR 0.632, influence 0.072, profile [0, 0, 0.32, 1]
+exactly_one: distance to rule 0.5303, to OR 0.030, influence 0.034, profile [0.24, 1, 1, 1]
+
+Triggers
+n32-front-0: all-false 0, trigger share 0.27586206896551724, profile [0, 1, 1, 1]
+n32-middle-1: all-false 0, trigger share 0.3103448275862069, profile [0, 1, 1, 1]
+n32-back-2: all-false 0, trigger share 0.9310344827586207, profile [0, 1, 1, 1]
+n32-front-3: all-false 0, trigger share 0.6551724137931034, profile [0, 1, 1, 1]
+n128-front-0: all-false 1, trigger share None, profile [1, 1, 1, 1]
+n128-middle-1: all-false 1, trigger share None, profile [1, 1, 1, 1]
+n128-back-2: all-false 1, trigger share None, profile [1, 1, 1, 1]
+n128-front-3: all-false 1, trigger share None, profile [1, 1, 1, 1]
+average trigger share, n = 32: 0.543 [0.293, 0.793]
